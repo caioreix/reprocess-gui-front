@@ -22,7 +22,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.className}`}>
         <ThemeToggle>
-          <div className="bg-zinc-100 dark:bg-zinc-900">
+          <div className="bg-zinc-100 dark:bg-zinc-900 h-screen w-screen">
             {children}
           </div>
         </ThemeToggle>
